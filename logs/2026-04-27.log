@@ -1,0 +1,30 @@
+2026-04-27 10:17:04,661 - INFO - Travel agent created successfully with the soecified model and tools.
+2026-04-27 10:17:44,547 - INFO - TravelPlanner initialized successfully with the travel agent.
+2026-04-27 10:17:44,573 - ERROR - Error occured while creating user propmt for itinerary creation with error: _init_chat_model_helper() missing 1 required positional argument: 'model'
+2026-04-27 10:17:44,576 - ERROR - Error occurred while creating itinerary with error: CustomException (Error Detail: Failed to create user propmt for itinerary creation | _init_chat_model_helper() missing 1 required positional argument: 'model'  | file : C:\Users\vasip\LLMCourse\Redbus_Travel_AI_Agent\src\core\planner.py | line number: 30): Failed to create user propmt for itinerary creation | _init_chat_model_helper() missing 1 required positional argument: 'model'  | file : C:\Users\vasip\LLMCourse\Redbus_Travel_AI_Agent\src\core\planner.py | line number: 30
+2026-04-27 10:18:39,017 - INFO - Travel agent created successfully with the soecified model and tools.
+2026-04-27 10:19:18,975 - INFO - TravelPlanner initialized successfully with the travel agent.
+2026-04-27 10:19:18,976 - ERROR - Error occured while creating user propmt for itinerary creation with error: _init_chat_model_helper() missing 1 required positional argument: 'model'
+2026-04-27 10:19:18,976 - ERROR - Error occurred while creating itinerary with error: CustomException (Error Detail: Failed to create user propmt for itinerary creation | _init_chat_model_helper() missing 1 required positional argument: 'model'  | file : C:\Users\vasip\LLMCourse\Redbus_Travel_AI_Agent\src\core\planner.py | line number: 30): Failed to create user propmt for itinerary creation | _init_chat_model_helper() missing 1 required positional argument: 'model'  | file : C:\Users\vasip\LLMCourse\Redbus_Travel_AI_Agent\src\core\planner.py | line number: 30
+2026-04-27 10:27:40,688 - INFO - Travel agent created successfully with the soecified model and tools.
+2026-04-27 10:28:27,806 - INFO - TravelPlanner initialized successfully with the travel agent.
+2026-04-27 10:28:28,923 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-27 10:28:28,958 - INFO - Performing Tavily search for a query:Chirala travel guide June
+2026-04-27 10:28:28,962 - INFO - Performing Tavily search for a query:Chirala culture
+2026-04-27 10:28:28,968 - INFO - Performing Tavily search for a query:Chirala food
+2026-04-27 10:28:28,973 - INFO - Performing Tavily search for a query:Chirala accommodations
+2026-04-27 10:28:28,978 - INFO - Performing Tavily search for a query:Chirala dining options
+2026-04-27 10:28:28,982 - INFO - Performing Google Serper Search for query:Chirala travel tips
+2026-04-27 10:28:28,985 - INFO - Performing Google Serper Search for query:Chirala weather June
+2026-04-27 10:28:28,989 - INFO - Performing Google Serper Search for query:Chirala events June
+2026-04-27 10:28:28,992 - INFO - Performing Tavily search for a query:Chirala balanced travel
+2026-04-27 10:28:28,995 - INFO - Performing Tavily search for a query:Chirala moderate pace travel
+2026-04-27 10:28:29,753 - INFO - Tavily search completed successfully for query: Chirala dining options
+2026-04-27 10:28:29,805 - INFO - Tavily search completed successfully for query: Chirala culture
+2026-04-27 10:28:29,954 - INFO - Tavily search completed successfully for query: Chirala balanced travel
+2026-04-27 10:28:29,971 - INFO - Tavily search completed successfully for query: Chirala accommodations
+2026-04-27 10:28:30,006 - INFO - Tavily search completed successfully for query: Chirala travel guide June
+2026-04-27 10:28:30,098 - INFO - Tavily search completed successfully for query: Chirala food
+2026-04-27 10:28:30,111 - INFO - Tavily search completed successfully for query: Chirala moderate pace travel
+2026-04-27 10:28:32,537 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-27 10:28:32,545 - INFO - Successfully created itinerary for Chirala with interests ['Culture', 'Food'] and travel style Balanced.

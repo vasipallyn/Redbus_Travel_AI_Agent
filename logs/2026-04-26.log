@@ -1,0 +1,18 @@
+2026-04-26 20:37:56,735 - INFO - Successfully created itinerary for Paris with interests ['Culture', 'Food'] and travel style Balanced.
+2026-04-26 20:38:01,128 - INFO - Successfully created itinerary for Paris with interests ['Culture', 'Food'] and travel style Balanced.
+2026-04-26 20:55:35,434 - INFO - TravelPlanner initialized successfully with the travel agent.
+2026-04-26 20:55:35,435 - ERROR - Error occured while creating user propmt for itinerary creation with error: name 'pace' is not defined
+2026-04-26 20:55:35,435 - ERROR - Error occurred while creating itinerary with error: CustomException (Error Detail: Failed to create user propmt for itinerary creation | name 'pace' is not defined  | file : C:\Users\vasip\LLMCourse\Redbus_Travel_AI_Agent\src\core\planner.py | line number: 24): Failed to create user propmt for itinerary creation | name 'pace' is not defined  | file : C:\Users\vasip\LLMCourse\Redbus_Travel_AI_Agent\src\core\planner.py | line number: 24
+2026-04-26 20:55:43,844 - INFO - TravelPlanner initialized successfully with the travel agent.
+2026-04-26 20:55:43,844 - ERROR - Error occured while creating user propmt for itinerary creation with error: name 'pace' is not defined
+2026-04-26 20:55:43,844 - ERROR - Error occurred while creating itinerary with error: CustomException (Error Detail: Failed to create user propmt for itinerary creation | name 'pace' is not defined  | file : C:\Users\vasip\LLMCourse\Redbus_Travel_AI_Agent\src\core\planner.py | line number: 24): Failed to create user propmt for itinerary creation | name 'pace' is not defined  | file : C:\Users\vasip\LLMCourse\Redbus_Travel_AI_Agent\src\core\planner.py | line number: 24
+2026-04-26 20:56:50,229 - INFO - TravelPlanner initialized successfully with the travel agent.
+2026-04-26 20:56:50,236 - ERROR - Error occured while creating user propmt for itinerary creation with error: name 'pace' is not defined
+2026-04-26 20:56:50,237 - ERROR - Error occurred while creating itinerary with error: CustomException (Error Detail: Failed to create user propmt for itinerary creation | name 'pace' is not defined  | file : C:\Users\vasip\LLMCourse\Redbus_Travel_AI_Agent\src\core\planner.py | line number: 24): Failed to create user propmt for itinerary creation | name 'pace' is not defined  | file : C:\Users\vasip\LLMCourse\Redbus_Travel_AI_Agent\src\core\planner.py | line number: 24
+2026-04-26 20:57:24,298 - INFO - TravelPlanner initialized successfully with the travel agent.
+2026-04-26 20:57:24,298 - ERROR - Error occured while creating user propmt for itinerary creation with error: name 'pace' is not defined
+2026-04-26 20:57:24,298 - ERROR - Error occurred while creating itinerary with error: CustomException (Error Detail: Failed to create user propmt for itinerary creation | name 'pace' is not defined  | file : C:\Users\vasip\LLMCourse\Redbus_Travel_AI_Agent\src\core\planner.py | line number: 24): Failed to create user propmt for itinerary creation | name 'pace' is not defined  | file : C:\Users\vasip\LLMCourse\Redbus_Travel_AI_Agent\src\core\planner.py | line number: 24
+2026-04-26 20:58:02,788 - INFO - TravelPlanner initialized successfully with the travel agent.
+2026-04-26 20:58:02,795 - INFO - Successfully created itinerary for Paris with interests ['Culture', 'Food'] and travel style Balanced.
+2026-04-26 20:59:42,037 - INFO - TravelPlanner initialized successfully with the travel agent.
+2026-04-26 20:59:42,037 - INFO - Successfully created itinerary for Paris with interests ['Culture', 'Food'] and travel style Balanced.
